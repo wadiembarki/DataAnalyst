@@ -1,0 +1,27 @@
+{
+	"id": "6021c829-7ac5-49cb-99f8-fa0a10a76018",
+	"name": "locally",
+	"values": [
+		{
+			"key": "url",
+			"value": "localhost:3000",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "partie",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "courseID",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		}
+	],
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2025-01-06T18:43:42.713Z",
+	"_postman_exported_using": "Postman/11.23.3"
+}

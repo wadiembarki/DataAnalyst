@@ -1,0 +1,76 @@
+{
+   "police": {
+    "policyNumber": "310210110",
+    "status": "POS_INFORCE",
+    "issueDate": "2024-01-12",
+    "productGroup": "placements",
+    "isFERRFRV": true,
+    "ownerName": "wadie",
+    "totalsummary": {
+      "totlal31Janvier": 10000,
+      "totlal31Mars": 20000
+    }
+  },
+  "owner": {
+    "name": "wadie",
+    "lastname": "mbarki",
+    "age": 46
+  },
+  "partie": [
+    {
+      "partienumber": 1,
+      "regime": "REER",
+      "montant": 15000,
+      "adresse": [
+        {
+          "adress1": "899 rue bellerose",
+          "codeposrtal": "G8T 8X6",
+          "ville": "trois-rivieres"
+        }
+      ],
+      "phone": [
+        {
+          "codephone": 514,
+          "phonenumber": 4430236
+        }
+      ]
+    },
+    {
+      "partienumber": 2,
+      "regime": "FEER",
+      "montant": 20000,
+      "adresse": [
+        {
+          "adress1": "350 rue patry",
+          "codeposrtal": "A8T 8X6",
+          "ville": "Montreal"
+        }
+      ],
+      "phone": [
+        {
+          "codephone": 514,
+          "phonenumber": 4434382
+        }
+      ]
+    },
+    {
+      "partienumber": 3,
+      "regime": "CELI",
+      "montant": 30000,
+      "adresse": [
+        {
+          "adress1": "819 rue bellrive",
+          "codeposrtal": "G8T 8X6",
+          "ville": "trois-rivieres"
+        }
+      ],
+      "phone": [
+        {
+          "codephone": 514,
+          "phonenumber": 1111111
+        }
+      ]
+    }
+  ],
+  "users": []
+}
